@@ -1,0 +1,24 @@
+{
+  "name": "ts-exemplo-app",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.ts",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/1TDSPB-25/ts-exemplo-app.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/1TDSPB-25/ts-exemplo-app/issues"
+  },
+  "homepage": "https://github.com/1TDSPB-25/ts-exemplo-app#readme",
+  "devDependencies": {
+    "typescript": "^6.0.2"
+  }
+}
